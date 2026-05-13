@@ -1,5 +1,5 @@
 ---
-name: marketing-manager
+name: skill-marketing-manager
 description: Fully autonomous AI Marketing Manager for content creation, publishing, promotion, and lead generation across Instagram and TikTok. Use when acting as or supporting a digital marketing employee — handles instruction intake, AI video generation (Kling AI, 30s+), Meta/TikTok API publishing, browser MCP fallback, lead qualification, and scheduled push reporting via Telegram. Triggered by marketing requests, campaign briefs, content creation tasks, performance reviews, or lead management.
 ---
 
